@@ -1,0 +1,55 @@
+.wrapper {
+  max-width: 520px;
+  margin: 20px auto;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+
+.title {
+  margin: 0 0 12px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.input {
+  width: 110px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.textBox {
+  max-height: 0;         
+  overflow: hidden;       
+  transition-property: max-height;
+  transition-duration: 400ms; 
+  transition-timing-function: ease;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  padding: 0 12px;        
+}
+
+
+.textBox p {
+  margin: 10px 0;
+}
